@@ -1,4 +1,4 @@
-![SY0-501 Dumps](https://postimg.cc/svsTXFhv)
+![SY0-501 Practice Questions](https://postimg.cc/Cz2J4R2f)
 
 Pass the Security+ Certifications Certification Exam Easily!
 
